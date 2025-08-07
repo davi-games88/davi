@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site de Jogos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #1f1f1f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .game {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .game:hover {
+      transform: scale(1.02);
+    }
+    .game iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+    }
+    .game-title {
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jogos Grátis no Navegador</h1>
+    <p>Jogue direto no navegador - Sem instalar nada!</p>
+  </header>
+
+  <section class="games">
+    <div class="game">
+      <iframe src="https://html5.gamedistribution.com/1b2db398eb5c4fa1bfa16f12e4507cc4/?gd_sdk_referrer_url=embed"></iframe>
+      <div class="game-title">Moto X3M</div>
+    </div>
+
+    <div class="game">
+      <iframe src="https://html5.gamedistribution.com/295b9c22941d4a15838986d0a57e8fcf/?gd_sdk_referrer_url=embed"></iframe>
+      <div class="game-title">Basket Random</div>
+    </div>
+
+    <div class="game">
+      <iframe src="https://html5.gamedistribution.com/f4b6a3d1ff484d27adac4d1b4a29b674/?gd_sdk_referrer_url=embed"></iframe>
+      <div class="game-title">Stickman Hook</div>
+    </div>
+  </section>
+</body>
+</html>
